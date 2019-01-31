@@ -1,1 +1,10 @@
-Welcome to the STARE wiki!
+# Welcome to the STARE wiki!
+SpatioTemporal Adaptive Resolution Encoding (STARE) is a universal way to index Earth Science data for integrative analysis, wherein diverse kinds of data, e.g. swath, point, and grid, can efficiently be brought together and combined for further analysis. The properties of STARE indexing aid the efficient use of scalable, distributed storage and computing resources.
+***
+
+
+***
+# Acknowledgements
+
+STARE is supported by NASA ACCESS-17 Grant No. 80NSSC18M0118.
+
