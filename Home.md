@@ -3,6 +3,7 @@ SpatioTemporal Adaptive Resolution Encoding (STARE) is a universal way to index 
 ***
 * [API Notes](API)
 * [Data Management Plan](Data-Management-Plan)
+* [Open Source Development Plan](Open-Source-Software-Development-Plan)
 
 
 ***
