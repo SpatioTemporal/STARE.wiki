@@ -29,3 +29,5 @@ Team member OPeNDAP has experience in the development of secure data transport s
 ## Testing strategies
 Unit and integration testing will be used as appropriate. GitHub provides convenient access to continuous integration tools and services. Our repositories will be configured for regression/unit testing on updates. Bug fixes and new features will be documented through the addition of tests when possible. Most of our existing software repositories being applied to the STARE project already make use of such techniques. 
 
+# [Acknowledgements](Acknowledgements)
+
