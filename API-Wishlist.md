@@ -1,5 +1,6 @@
-# Notes
+[API](https://github.com/michaelleerilee/STARE/wiki/API)
 
+# Notes
 
 # A wish list or sketchpad for API functionality, both command-line and library.
 
