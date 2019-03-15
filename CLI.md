@@ -1,3 +1,3 @@
 
 # lookup
-A swiss army knife for examining 
+A Swiss army knife for examining and testing different encodings. Defaults to the legacy SDSS HTM.
