@@ -2,6 +2,6 @@
 
 # Dependencies
 ## Testing
-* [CUTE](https://github.com/PeterSommerlad/CUTE)
-* [Boost](https://www.boost.org/)
+* [CUTE](https://github.com/PeterSommerlad/CUTE) C++ Unit Testing Easier
+* [Boost](https://www.boost.org/) "Boost provides free peer-reviewed portable C++ source libraries."
 
