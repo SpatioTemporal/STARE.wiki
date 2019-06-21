@@ -1,8 +1,10 @@
 # Notes On Installation
 
 # Dependencies
+* STARE is currently based on C++11 or better.
 ## Testing
 * [CUTE](https://github.com/PeterSommerlad/CUTE) C++ Unit Testing Easier - PROVIDED - see external/CUTE
+ * NOTE: CUTE uses Boost if not using C++11 or better.
 ## Temporal and some spatial routines
 * [ERFA](https://github.com/liberfa/erfa) Essential Routines for Fundamental Astronomy - see external/ERFA
  * See also [IAU/SOFA](http://www.iausofa.org/)
