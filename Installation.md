@@ -12,6 +12,7 @@
 * [Boost](https://www.boost.org/) "Boost provides free peer-reviewed portable C++ source libraries."
 * python3, numpy
 ## PySTARE1
+* Will be renamed PySTARE when deprecated interface is deleted.
 * python3, numpy, SWIG
 
 
