@@ -3,6 +3,7 @@ SpatioTemporal Adaptive Resolution Encoding (STARE) is a universal way to index 
 ***
 * [Installation](Installation)
 * [API Notes](API)
+* [PySTARE](PySTARE)
 * [Command Line Tools](CLI)
 * [Data Management Plan](Data-Management-Plan)
 * [Open Source Development Plan](Open-Source-Software-Development-Plan)
