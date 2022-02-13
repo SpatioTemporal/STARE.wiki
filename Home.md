@@ -4,6 +4,7 @@ SpatioTemporal Adaptive Resolution Encoding (STARE) is a universal way to index 
 * [STARE Description (Draft, PDF, 2021-11-15)](files/2021-1115-STARE-Description-mlr-3a.pdf)
 [[files/STARE-IntersectingOrbitalSwaths.svg]]
 ***
+## Contents
 * [Installation](Installation)
 * [API Notes](API)
 * [PySTARE](PySTARE)
