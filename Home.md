@@ -12,5 +12,5 @@ SpatioTemporal Adaptive Resolution Encoding (STARE) is a universal way to index 
 ***
 # Acknowledgements
 
-STARE is supported by NASA ACCESS-17 Grant No. 80NSSC18M0118.
+STARE received support from NASA ACCESS-17 Grant No. 80NSSC18M0118.
 
